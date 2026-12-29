@@ -18,15 +18,25 @@
 
 ## 安装到个人 Codex
 
-已有本技能的设备无需重复安装。在新设备上，使用有仓库读取权限的 GitHub 账号登录 GitHub CLI，再在 PowerShell 中运行以下命令。若目标目录已经存在，请先核对本地版本。
+仓库已公开，安装无需登录 GitHub。已安装的设备无需重复安装。使用以下命令需要先安装 Git，若目标目录已存在，请先核对本地版本。
+
+**Windows PowerShell**
 
 ```powershell
 $codexDir = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
 $target = Join-Path $codexDir 'skills/gundam-style'
-gh repo clone MontaukLaw/gundam-style $target
+git clone https://github.com/MontaukLaw/gundam-style.git "$target"
 ```
 
-在 Codex 新会话中使用 `$gundam-style` 检查是否可用。
+**macOS 或 Linux**
+
+```bash
+git clone https://github.com/MontaukLaw/gundam-style.git "${CODEX_HOME:-$HOME/.codex}/skills/gundam-style"
+```
+
+没有安装 Git 也可以[下载 ZIP](https://github.com/MontaukLaw/gundam-style/archive/refs/heads/main.zip)。把解压后直接包含 `SKILL.md` 的文件夹改名为 `gundam-style`，放进用户主目录下的 `.codex/skills/`。若设置了 `CODEX_HOME`，则放进该目录下的 `skills/`。
+
+在 Codex 新会话中输入 `$gundam-style` 检查是否可用。
 
 ## 设计资料
 
