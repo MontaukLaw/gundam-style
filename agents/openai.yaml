@@ -1,0 +1,7 @@
+interface:
+  display_name: "高达风格产品设计"
+  short_description: "把高达改装模型的装甲分层、精密分件与涂装转化为实用产品外观"
+  default_prompt: "请用 $gundam-style 设计一款收纳柜，保留收纳和开合功能，让装甲分层、把手与分色相互呼应。"
+
+policy:
+  allow_implicit_invocation: true
