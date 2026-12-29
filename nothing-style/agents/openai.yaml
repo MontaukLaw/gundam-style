@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nothing 风格设计"
+  short_description: "用选择性透视、部件层次和状态反馈设计 Nothing 风格的产品与界面"
+  default_prompt: "请用 $nothing-style 设计这台桌面控制器的外观，保留原有孔位和功能，利用现有部件表现层次。"
+
+policy:
+  allow_implicit_invocation: true

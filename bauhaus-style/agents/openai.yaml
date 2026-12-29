@@ -1,0 +1,7 @@
+interface:
+  display_name: "包豪斯风格设计"
+  short_description: "从使用动作、材料和比例出发，设计包豪斯风格的产品、界面与平面作品"
+  default_prompt: "请用 $bauhaus-style 改造这台桌面控制器，保留孔位和功能，用几何比例和材料区分主次操作。"
+
+policy:
+  allow_implicit_invocation: true
